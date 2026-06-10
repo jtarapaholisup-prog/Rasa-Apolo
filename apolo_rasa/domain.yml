@@ -1,0 +1,147 @@
+version: "3.1"
+
+intents:
+  - saludar
+  - despedirse
+  - afirmar
+  - negar
+  - expresar_bienestar
+  - expresar_tristeza
+  - expresar_estres_academico
+  - expresar_miedo_academico
+  - expresar_ansiedad
+  - expresar_desmotivacion
+  - expresar_agotamiento
+  - expresar_soledad
+  - consultar_horario
+  - consultar_becas
+  - pedir_apoyo_emocional
+
+slots:
+  emocion_detectada:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+
+responses:
+  utter_tecnica_respiracion:
+  - text: "Probemos una técnica de respiración. Inhala lentamente
+           por 4 segundos, retén el aire 4 segundos y exhala
+           otros 4 segundos. Repítelo 3 veces.
+           ¿Te ayudó a sentirte un poco más tranquilo?"
+
+  utter_validar_emocion:
+  - text: "Lo que sientes es completamente válido. Todos pasamos
+           por momentos difíciles y reconocer cómo nos sentimos
+           es el primer paso para mejorar.
+           ¿Hay algo concreto que pueda ayudarte hoy?"
+
+  utter_consejo_estudio:
+  - text: "Un consejo que ayuda mucho: en vez de intentar estudiar
+           todo, enfócate en los 3 temas más importantes del examen.
+           Estudia en bloques de 25 minutos con 5 de descanso
+           — técnica Pomodoro. ¿Cuánto tiempo tienes disponible?"
+
+  utter_consejo_descanso:
+  - text: "El descanso no es tiempo perdido — es parte del
+           aprendizaje. Tu cerebro consolida la información
+           mientras duermes. Intenta dormir al menos 7 horas
+           esta noche aunque sientas que hay mucho por estudiar.
+           ¿Puedes intentarlo?"
+
+  utter_consejo_habitos:
+  - text: "Tres hábitos que ayudan con la ansiedad académica:
+           primero, organiza tus tareas por prioridad cada mañana.
+           Segundo, toma descansos activos de 5 minutos cada hora.
+           Tercero, habla con alguien de confianza sobre lo que sientes.
+           ¿Cuál de estos podrías intentar hoy?"
+
+  utter_consejo_motivacion:
+  - text: "Cuando la motivación flaquea, ayuda volver a lo básico.
+           Recuerda una vez en que superaste algo difícil en la
+           universidad. Si lo hiciste antes, puedes hacerlo ahora.
+           ¿Cuál fue ese momento?"
+
+  utter_consejo_conexion:
+  - text: "Una forma de conectar con compañeros es buscar grupos
+           de estudio de tu carrera o participar en actividades
+           extracurriculares. El servicio de Bienestar Estudiantil
+           también organiza actividades grupales.
+           ¿Te gustaría saber más sobre esas actividades?"
+
+  utter_seguir_escuchando:
+  - text: "Está bien, no tienes que resolver nada ahora mismo.
+           Estoy aquí para escucharte. Cuéntame más sobre
+           cómo te sientes."
+
+  utter_saludo:
+  - text: "Hola, soy Apolo. Estoy aquí para acompañarte.
+           ¿Cómo te sientes hoy?"
+
+  utter_despedida:
+  - text: "Fue un placer acompañarte. Recuerda que
+           puedes volver cuando lo necesites. ¡Cuídate!"
+
+  utter_bienestar:
+  - text: "Me alegra mucho escuchar eso. Mantener ese
+           estado de ánimo positivo es muy importante.
+           ¿Hay algo en lo que pueda ayudarte hoy?"
+
+  utter_horario_bienestar:
+  - text: "El servicio de Bienestar Estudiantil atiende
+           de lunes a viernes de 9am a 5pm.
+           Puedes escribirles o ir directamente a la
+           oficina de bienestar de tu facultad."
+
+  utter_becas:
+  - text: "Para información sobre becas puedes acercarte
+           a la oficina de Bienestar Estudiantil o
+           revisar el portal de tu universidad.
+           ¿Quieres que te ayude con algo más?"
+
+  utter_apoyo_profesional:
+  - text: "Entiendo que estás pasando por un momento
+           difícil. Te recomiendo hablar con un
+           profesional del servicio de Bienestar
+           Estudiantil. No tienes que pasar por esto
+           solo. ¿Quieres que te dé más información?"
+
+  utter_default:
+  - text: "Entiendo. ¿Puedes contarme un poco más
+           sobre cómo te sientes?"
+           
+  utter_info_bienestar:
+  - text: "Puedes contactar al servicio de Bienestar Estudiantil
+           directamente en la oficina de tu facultad de lunes a
+           viernes de 9am a 5pm. También puedes escribir al
+           correo bienestar@upc.pe para agendar una cita.
+           Recuerda que es completamente confidencial."
+
+actions:
+  - action_respuesta_estres
+  - action_respuesta_tristeza
+  - action_respuesta_miedo
+  - action_respuesta_ansiedad
+  - action_respuesta_desmotivacion
+  - action_respuesta_agotamiento
+  - action_respuesta_soledad
+  - utter_saludo
+  - utter_despedida
+  - utter_bienestar
+  - utter_horario_bienestar
+  - utter_becas
+  - utter_apoyo_profesional
+  - utter_default
+  - utter_tecnica_respiracion
+  - utter_validar_emocion
+  - utter_consejo_estudio
+  - utter_consejo_descanso
+  - utter_consejo_habitos
+  - utter_consejo_motivacion
+  - utter_consejo_conexion
+  - utter_seguir_escuchando
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

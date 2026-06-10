@@ -1,0 +1,650 @@
+[
+  {
+    "text": "bye",
+    "intent": "despedirse",
+    "intent_prediction": {
+      "name": "saludar",
+      "confidence": 0.6805384159088135
+    }
+  },
+  {
+    "text": "está bien",
+    "intent": "afirmar",
+    "intent_prediction": {
+      "name": "expresar_bienestar",
+      "confidence": 0.4902889132499695
+    }
+  },
+  {
+    "text": "nel",
+    "intent": "negar",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.5285719633102417
+    }
+  },
+  {
+    "text": "tengo el corazón muy pesado",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.9069530963897705
+    }
+  },
+  {
+    "text": "me cuesta sonreír aunque quiera",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.3512887954711914
+    }
+  },
+  {
+    "text": "me siento muy mal emocionalmente sin motivo claro",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "pedir_apoyo_emocional",
+      "confidence": 0.7003580331802368
+    }
+  },
+  {
+    "text": "me siento agobiado con los exámenes",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.853151798248291
+    }
+  },
+  {
+    "text": "ya no puedo más con la universidad",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.9243019819259644
+    }
+  },
+  {
+    "text": "no duermo bien de la cantidad de cosas que tengo pendientes",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.6180575489997864
+    }
+  },
+  {
+    "text": "me da pánico hablar en público en clase",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.9921112060546875
+    }
+  },
+  {
+    "text": "me da pavor el parcial",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.9178000688552856
+    }
+  },
+  {
+    "text": "siento pánico cada vez que hay examen",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.4008541405200958
+    }
+  },
+  {
+    "text": "me cuesta respirar cuando pienso en el examen",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_miedo_academico",
+      "confidence": 0.2523271441459656
+    }
+  },
+  {
+    "text": "no puedo dejar de pensar en todo lo que puede salir mal",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.787266194820404
+    }
+  },
+  {
+    "text": "me da taquicardia cuando pienso en mis notas",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.5362669825553894
+    }
+  },
+  {
+    "text": "siento una presión en el pecho que no se va",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.9683739542961121
+    }
+  },
+  {
+    "text": "no tengo ganas de estudiar",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.8152951598167419
+    }
+  },
+  {
+    "text": "perdí las ganas de todo",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.8240962028503418
+    }
+  },
+  {
+    "text": "llevo semanas sin dormir bien por la carga académica",
+    "intent": "expresar_agotamiento",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.998299777507782
+    }
+  },
+  {
+    "text": "quiero hablar con el psicólogo de la universidad",
+    "intent": "pedir_apoyo_emocional",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.39947783946990967
+    }
+  },
+  {
+    "text": "buenas noches me voy",
+    "intent": "despedirse",
+    "intent_prediction": {
+      "name": "saludar",
+      "confidence": 0.9035636186599731
+    }
+  },
+  {
+    "text": "estoy muy deprimido y no sé cómo salir",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "pedir_apoyo_emocional",
+      "confidence": 0.8775978684425354
+    }
+  },
+  {
+    "text": "siento que estoy cayendo y no puedo parar",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.2554168701171875
+    }
+  },
+  {
+    "text": "la universidad me tiene loco",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.8542976379394531
+    }
+  },
+  {
+    "text": "no sé si voy a aprobar",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.6894379258155823
+    }
+  },
+  {
+    "text": "me da miedo perder la beca",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "consultar_becas",
+      "confidence": 0.7629271149635315
+    }
+  },
+  {
+    "text": "me paralizo cuando tengo que entregar un trabajo",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_miedo_academico",
+      "confidence": 0.8307743668556213
+    }
+  },
+  {
+    "text": "tengo ataques de pánico antes de las exposiciones",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_miedo_academico",
+      "confidence": 0.9707724452018738
+    }
+  },
+  {
+    "text": "siento que todo es inútil",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.8607779145240784
+    }
+  },
+  {
+    "text": "llego a casa y me caigo del sueño",
+    "intent": "expresar_agotamiento",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.4959953725337982
+    }
+  },
+  {
+    "text": "la soledad me está afectando mucho",
+    "intent": "expresar_soledad",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.415304571390152
+    }
+  },
+  {
+    "text": "dónde queda bienestar estudiantil",
+    "intent": "consultar_horario",
+    "intent_prediction": {
+      "name": "consultar_becas",
+      "confidence": 0.3429860472679138
+    }
+  },
+  {
+    "text": "así es",
+    "intent": "afirmar",
+    "intent_prediction": {
+      "name": "negar",
+      "confidence": 0.2835332155227661
+    }
+  },
+  {
+    "text": "dale",
+    "intent": "afirmar",
+    "intent_prediction": {
+      "name": "saludar",
+      "confidence": 0.6890753507614136
+    }
+  },
+  {
+    "text": "entendido",
+    "intent": "afirmar",
+    "intent_prediction": {
+      "name": "saludar",
+      "confidence": 0.8464658856391907
+    }
+  },
+  {
+    "text": "para nada",
+    "intent": "negar",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.5025067329406738
+    }
+  },
+  {
+    "text": "siento que todo está oscuro a mi alrededor",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.7234207391738892
+    }
+  },
+  {
+    "text": "nada me da alegría ya",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.5804387927055359
+    }
+  },
+  {
+    "text": "me cuesta hablar con la gente de lo mal que estoy",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.6624524593353271
+    }
+  },
+  {
+    "text": "no tengo esperanza de que las cosas mejoren",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.7678512930870056
+    }
+  },
+  {
+    "text": "la presión de los exámenes me está aplastando",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.922110378742218
+    }
+  },
+  {
+    "text": "me paralizo cuando tengo que dar un examen",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.9972847700119019
+    }
+  },
+  {
+    "text": "tengo nervios por la exposición de mañana",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.8519790768623352
+    }
+  },
+  {
+    "text": "siento el corazón acelerado sin motivo aparente",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.8740559816360474
+    }
+  },
+  {
+    "text": "tengo el estómago revuelto de los nervios",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.45823022723197937
+    }
+  },
+  {
+    "text": "siento que algo malo va a pasar y no puedo evitarlo",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.6196388602256775
+    }
+  },
+  {
+    "text": "perdí el interés en todos mis cursos este ciclo",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.988593578338623
+    }
+  },
+  {
+    "text": "quiero abandonar todo y empezar de cero",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.7523548603057861
+    }
+  },
+  {
+    "text": "me da pereza todo lo relacionado a la universidad",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.831376314163208
+    }
+  },
+  {
+    "text": "me siento drenado",
+    "intent": "expresar_agotamiento",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.2697770297527313
+    }
+  },
+  {
+    "text": "tengo ojeras y no puedo concentrarme",
+    "intent": "expresar_agotamiento",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.6074537038803101
+    }
+  },
+  {
+    "text": "me gustaría hablar con un profesional",
+    "intent": "pedir_apoyo_emocional",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.5766088366508484
+    }
+  },
+  {
+    "text": "estoy muy mal emocionalmente",
+    "intent": "pedir_apoyo_emocional",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.9958775043487549
+    }
+  },
+  {
+    "text": "adiós",
+    "intent": "despedirse",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.4776995778083801
+    }
+  },
+  {
+    "text": "no gracias",
+    "intent": "negar",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.8087392449378967
+    }
+  },
+  {
+    "text": "aprobé el curso",
+    "intent": "expresar_bienestar",
+    "intent_prediction": {
+      "name": "saludar",
+      "confidence": 0.4020932614803314
+    }
+  },
+  {
+    "text": "ya no tengo ganas de levantarme de la cama",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.9470493793487549
+    }
+  },
+  {
+    "text": "siento que soy un fracaso como persona",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.5829417109489441
+    }
+  },
+  {
+    "text": "le tengo terror a los exámenes",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.9853386878967285
+    }
+  },
+  {
+    "text": "siento un nudo en la garganta antes de los exámenes",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.5756691098213196
+    }
+  },
+  {
+    "text": "la ansiedad me impide dormir bien antes de los parciales",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.9555317163467407
+    }
+  },
+  {
+    "text": "tengo miedo constante de hacer el ridículo en clase",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_miedo_academico",
+      "confidence": 0.9384883046150208
+    }
+  },
+  {
+    "text": "siento que la carrera no es para mí",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_estres_academico",
+      "confidence": 0.26087486743927
+    }
+  },
+  {
+    "text": "siento que mi mente está bloqueada de tanto estudiar",
+    "intent": "expresar_agotamiento",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.9676461815834045
+    }
+  },
+  {
+    "text": "no sé a quién recurrir",
+    "intent": "pedir_apoyo_emocional",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.6086360812187195
+    }
+  },
+  {
+    "text": "saludos",
+    "intent": "saludar",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.8561884164810181
+    }
+  },
+  {
+    "text": "ey",
+    "intent": "saludar",
+    "intent_prediction": {
+      "name": "despedirse",
+      "confidence": 0.3901829123497009
+    }
+  },
+  {
+    "text": "ok",
+    "intent": "afirmar",
+    "intent_prediction": {
+      "name": "negar",
+      "confidence": 0.9472962021827698
+    }
+  },
+  {
+    "text": "no es así",
+    "intent": "negar",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.6584341526031494
+    }
+  },
+  {
+    "text": "no es correcto",
+    "intent": "negar",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.9024885892868042
+    }
+  },
+  {
+    "text": "hoy lloré solo en mi cuarto por horas",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.5130414962768555
+    }
+  },
+  {
+    "text": "siento que no merezco estar aquí",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.46360576152801514
+    }
+  },
+  {
+    "text": "no entiendo nada y el parcial es mañana",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "despedirse",
+      "confidence": 0.5435177087783813
+    }
+  },
+  {
+    "text": "no quiero jalar porque pierdo la matrícula",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "expresar_ansiedad",
+      "confidence": 0.3203314542770386
+    }
+  },
+  {
+    "text": "no puedo concentrarme porque mi mente no para",
+    "intent": "expresar_ansiedad",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.9090116620063782
+    }
+  },
+  {
+    "text": "nada me entusiasma",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.44667574763298035
+    }
+  },
+  {
+    "text": "nada de lo que estudio me apasiona",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.6794205904006958
+    }
+  },
+  {
+    "text": "siento el cuerpo pesado todo el tiempo",
+    "intent": "expresar_agotamiento",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.6735389232635498
+    }
+  },
+  {
+    "text": "cuándo es la convocatoria de becas",
+    "intent": "consultar_becas",
+    "intent_prediction": {
+      "name": "despedirse",
+      "confidence": 0.322157084941864
+    }
+  },
+  {
+    "text": "me siento muy mal y no sé qué hacer",
+    "intent": "pedir_apoyo_emocional",
+    "intent_prediction": {
+      "name": "expresar_tristeza",
+      "confidence": 0.8179649114608765
+    }
+  },
+  {
+    "text": "quiero que me ayuden",
+    "intent": "pedir_apoyo_emocional",
+    "intent_prediction": {
+      "name": "negar",
+      "confidence": 0.45775511860847473
+    }
+  }
+]

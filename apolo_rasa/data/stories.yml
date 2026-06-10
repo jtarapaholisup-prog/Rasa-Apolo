@@ -1,0 +1,239 @@
+version: "3.1"
+
+stories:
+
+# ── SALUDOS Y BIENESTAR ───────────────────────────────────────────────────────
+
+- story: saludo simple
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+
+- story: saludo y bienestar
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_bienestar
+  - action: utter_bienestar
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: saludo y despedida directa
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: despedirse
+  - action: utter_despedida
+
+# ── ESTRÉS ACADÉMICO ──────────────────────────────────────────────────────────
+
+- story: estres academico con cierre positivo
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_estres_academico
+  - action: action_respuesta_estres
+  - intent: afirmar
+  - action: utter_tecnica_respiracion
+  - intent: afirmar
+  - action: utter_apoyo_profesional
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: estres academico con negacion
+  steps:
+  - intent: expresar_estres_academico
+  - action: action_respuesta_estres
+  - intent: negar
+  - action: utter_seguir_escuchando
+  - intent: expresar_tristeza
+  - action: action_respuesta_tristeza
+  - intent: afirmar
+  - action: utter_apoyo_profesional
+
+- story: estres academico directo sin saludo
+  steps:
+  - intent: expresar_estres_academico
+  - action: action_respuesta_estres
+  - intent: afirmar
+  - action: utter_tecnica_respiracion
+
+# ── MIEDO ACADÉMICO ───────────────────────────────────────────────────────────
+
+- story: miedo academico con tecnica y cierre
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_miedo_academico
+  - action: action_respuesta_miedo
+  - intent: afirmar
+  - action: utter_tecnica_respiracion
+  - intent: afirmar
+  - action: utter_consejo_estudio
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: miedo academico con apoyo profesional
+  steps:
+  - intent: expresar_miedo_academico
+  - action: action_respuesta_miedo
+  - intent: negar
+  - action: utter_apoyo_profesional
+
+# ── TRISTEZA ──────────────────────────────────────────────────────────────────
+
+- story: tristeza con escucha y cierre
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_tristeza
+  - action: action_respuesta_tristeza
+  - intent: afirmar
+  - action: utter_validar_emocion
+  - intent: afirmar
+  - action: utter_apoyo_profesional
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: tristeza sin mejora
+  steps:
+  - intent: expresar_tristeza
+  - action: action_respuesta_tristeza
+  - intent: negar
+  - action: utter_apoyo_profesional
+
+# ── ANSIEDAD ──────────────────────────────────────────────────────────────────
+
+- story: ansiedad con tecnica y cierre
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_ansiedad
+  - action: action_respuesta_ansiedad
+  - intent: afirmar
+  - action: utter_tecnica_respiracion
+  - intent: afirmar
+  - action: utter_consejo_habitos
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: ansiedad seguida de miedo
+  steps:
+  - intent: expresar_ansiedad
+  - action: action_respuesta_ansiedad
+  - intent: expresar_miedo_academico
+  - action: action_respuesta_miedo
+  - intent: afirmar
+  - action: utter_apoyo_profesional
+
+# ── AGOTAMIENTO ───────────────────────────────────────────────────────────────
+
+- story: agotamiento con consejo de descanso
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_agotamiento
+  - action: action_respuesta_agotamiento
+  - intent: afirmar
+  - action: utter_consejo_descanso
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: agotamiento seguido de ansiedad por examen
+  steps:
+  - intent: expresar_agotamiento
+  - action: action_respuesta_agotamiento
+  - intent: expresar_ansiedad
+  - action: action_respuesta_ansiedad
+  - intent: afirmar
+  - action: utter_tecnica_respiracion
+
+- story: agotamiento seguido de miedo academico
+  steps:
+  - intent: expresar_agotamiento
+  - action: action_respuesta_agotamiento
+  - intent: expresar_miedo_academico
+  - action: action_respuesta_miedo
+  - intent: afirmar
+  - action: utter_consejo_estudio
+
+# ── DESMOTIVACIÓN ─────────────────────────────────────────────────────────────
+
+- story: desmotivacion con reflexion y cierre
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_desmotivacion
+  - action: action_respuesta_desmotivacion
+  - intent: afirmar
+  - action: utter_consejo_motivacion
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: desmotivacion sin mejora
+  steps:
+  - intent: expresar_desmotivacion
+  - action: action_respuesta_desmotivacion
+  - intent: negar
+  - action: utter_apoyo_profesional
+
+# ── SOLEDAD ───────────────────────────────────────────────────────────────────
+
+- story: soledad con consejo de conexion
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: expresar_soledad
+  - action: action_respuesta_soledad
+  - intent: afirmar
+  - action: utter_consejo_conexion
+  - intent: despedirse
+  - action: utter_despedida
+
+# ── CONSULTAS ACADÉMICAS ──────────────────────────────────────────────────────
+
+- story: consulta horario simple
+  steps:
+  - intent: consultar_horario
+  - action: utter_horario_bienestar
+
+- story: consulta becas simple
+  steps:
+  - intent: consultar_becas
+  - action: utter_becas
+
+- story: consulta horario y luego expresa emocion
+  steps:
+  - intent: consultar_horario
+  - action: utter_horario_bienestar
+  - intent: expresar_estres_academico
+  - action: action_respuesta_estres
+
+# ── PEDIR APOYO ───────────────────────────────────────────────────────────────
+
+- story: pide apoyo emocional directo
+  steps:
+  - intent: pedir_apoyo_emocional
+  - action: utter_apoyo_profesional
+
+- story: pide apoyo despues de emocion negativa
+  steps:
+  - intent: expresar_tristeza
+  - action: action_respuesta_tristeza
+  - intent: pedir_apoyo_emocional
+  - action: utter_apoyo_profesional
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: apoyo profesional con seguimiento informacion
+  steps:
+  - intent: expresar_estres_academico
+  - action: action_respuesta_estres
+  - intent: afirmar
+  - action: utter_tecnica_respiracion
+  - intent: afirmar
+  - action: utter_apoyo_profesional
+  - intent: afirmar
+  - action: utter_info_bienestar
+  - intent: despedirse
+  - action: utter_despedida

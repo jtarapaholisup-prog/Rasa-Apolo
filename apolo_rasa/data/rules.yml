@@ -1,0 +1,28 @@
+version: "3.1"
+
+rules:
+
+- rule: responder saludo siempre
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+
+- rule: responder despedida siempre
+  steps:
+  - intent: despedirse
+  - action: utter_despedida
+
+- rule: consulta horario siempre
+  steps:
+  - intent: consultar_horario
+  - action: utter_horario_bienestar
+
+- rule: consulta becas siempre
+  steps:
+  - intent: consultar_becas
+  - action: utter_becas
+
+- rule: pide apoyo siempre
+  steps:
+  - intent: pedir_apoyo_emocional
+  - action: utter_apoyo_profesional

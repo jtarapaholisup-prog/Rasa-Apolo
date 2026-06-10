@@ -1,0 +1,375 @@
+version: "3.1"
+
+nlu:
+
+- intent: saludar
+  examples: |
+    - hola
+    - buenas
+    - hola Apolo
+    - buenos días
+    - buenas tardes
+    - buenas noches
+    - hey
+    - qué tal
+    - holi
+    - hi
+    - saludos
+    - qué hay
+    - buen día
+    - hola cómo estás
+    - ey
+    - hola necesito hablar
+    - hola estoy aquí
+    - buenas necesito ayuda
+    - hola quiero conversar
+    - qué tal Apolo
+    - hola Apolo cómo estás
+    - buenas tardes Apolo
+    - hola me alegra encontrarte
+    - hola quiero contarte algo
+    - buenas noches Apolo
+
+- intent: despedirse
+  examples: |
+    - chau
+    - adiós
+    - hasta luego
+    - nos vemos
+    - bye
+    - hasta pronto
+    - me voy
+    - chao
+    - hasta mañana
+    - cuídate
+    - gracias hasta luego
+    - me despido
+    - ya me voy
+    - buenas noches me voy
+    - hasta la próxima
+
+- intent: afirmar
+  examples: |
+    - sí
+    - si
+    - claro
+    - por supuesto
+    - exacto
+    - correcto
+    - así es
+    - sí claro
+    - ok
+    - dale
+    - ya
+    - sip
+    - de acuerdo
+    - está bien
+    - sí me ayudó
+    - sí quiero
+    - sí por favor
+    - me ayudó gracias
+    - funcionó
+    - sí gracias
+    - entendido
+    - perfecto
+
+- intent: negar
+  examples: |
+    - no
+    - para nada
+    - no creo
+    - no quiero
+    - no gracias
+    - nope
+    - nel
+    - no es así
+    - no me parece
+    - no quiero hablar de eso
+    - prefiero no
+    - no por ahora
+    - todavía no
+    - no está bien
+    - no es correcto
+
+- intent: expresar_bienestar
+  examples: |
+    - me siento bien
+    - estoy bien
+    - todo está bien
+    - me siento genial
+    - estoy muy bien gracias
+    - hoy fue un buen día
+    - me fue bien en el examen
+    - aprobé el curso
+    - me siento contento
+    - estoy feliz
+    - me siento muy bien hoy
+    - todo va bien
+    - estoy tranquilo
+    - me siento animado
+    - hoy me siento excelente
+
+- intent: expresar_tristeza
+  examples: |
+    - me dan ganas de llorar y no sé por qué
+    - hoy lloré solo en mi cuarto por horas
+    - siento un dolor en el pecho que no se va
+    - me siento roto por dentro
+    - ya no tengo ganas de levantarme de la cama
+    - lloro sin razón aparente todo el tiempo
+    - tengo el corazón muy pesado
+    - siento una tristeza profunda que no puedo explicar
+    - me derrumbé emocionalmente hoy
+    - me cuesta sonreír aunque quiera
+    - ya no disfruto nada de lo que antes me gustaba
+    - estoy muy deprimido y no sé cómo salir
+    - siento que todo está oscuro a mi alrededor
+    - me siento vacío por dentro
+    - nada me da alegría ya
+    - siento que soy un fracaso como persona
+    - me da vergüenza lo que soy
+    - siento que no merezco estar aquí
+    - me siento muy mal emocionalmente sin motivo claro
+    - tengo días que solo quiero quedarme en cama llorando
+    - la tristeza no me deja concentrarme en nada
+    - siento que cargo un peso enorme en el pecho
+    - me cuesta hablar con la gente de lo mal que estoy
+    - me siento apagado por dentro
+    - ya no siento nada bueno
+    - todo lo que antes me gustaba ahora me da igual
+    - siento que estoy cayendo y no puedo parar
+    - me rompe que nadie note lo mal que estoy
+    - no tengo esperanza de que las cosas mejoren
+    - me siento completamente derrumbado
+
+- intent: expresar_estres_academico
+  examples: |
+    - estoy muy estresado con los parciales
+    - no puedo con tanta carga del curso
+    - me siento agobiado con los exámenes
+    - tengo demasiadas tareas y no llego
+    - ya no puedo más con la universidad
+    - la universidad me tiene loco
+    - no entiendo nada y el parcial es mañana
+    - estoy abrumado con todo lo que tengo que estudiar
+    - no llego a estudiar todo
+    - tengo un montón de trabajos encima
+    - no sé cómo voy a pasar este ciclo
+    - estoy colapsando con las tareas
+    - siento que no me alcanza el tiempo para estudiar
+    - tengo parcial y no estudié nada
+    - me está yendo muy mal en los cursos
+    - tengo demasiados exámenes juntos esta semana
+    - no me alcanza el tiempo para estudiar todo
+    - estoy abrumado con la cantidad de tareas que tengo
+    - siento que la carga académica es demasiada
+    - no puedo con todos los cursos al mismo tiempo
+    - me quedan tres parciales seguidos y no llegó
+    - tengo trabajos grupales y parciales encima a la vez
+    - la presión de los exámenes me está aplastando
+    - hay demasiado por estudiar y muy poco tiempo
+    - me siento sobrepasado por todo lo académico
+    - no sé cómo voy a llegar a todo este ciclo
+    - la carga del semestre me tiene colapsado
+    - no duermo bien de la cantidad de cosas que tengo pendientes
+    - siento que me falta tiempo para todo lo académico
+    - estoy a punto de colapsar con tanto estudio
+
+- intent: expresar_miedo_academico
+  examples: |
+    - tengo miedo de jalar el curso
+    - me da miedo el examen de mañana
+    - no sé si voy a aprobar
+    - le tengo terror a los exámenes
+    - me paralizo cuando tengo que dar un examen
+    - siento que voy a reprobar
+    - me da pánico hablar en público en clase
+    - tengo miedo de decepcionar a mis papás
+    - me da miedo perder la beca
+    - no quiero jalar porque pierdo la matrícula
+    - me aterra no poder graduarme
+    - el examen me tiene con miedo
+    - tengo nervios por la exposición de mañana
+    - me da pavor el parcial
+    - siento pánico cada vez que hay examen
+        - tengo miedo de jalar el curso
+    - me da miedo el examen de mañana
+    - no sé si voy a aprobar
+    - le tengo terror a los exámenes
+    - me paralizo cuando tengo que dar un examen
+    - siento que voy a reprobar
+    - me da pánico hablar en público en clase
+    - tengo miedo de decepcionar a mis papás
+    - me da miedo perder la beca
+    - no quiero jalar porque pierdo la matrícula
+    - me aterra no poder graduarme
+    - el examen me tiene con miedo
+    - tengo nervios por la exposición de mañana
+    - me da pavor el parcial
+    - siento pánico cada vez que hay examen
+    - me tiemblan las manos cuando tengo que exponer
+    - siento el corazón acelerado antes del examen
+    - me cuesta respirar cuando pienso en el parcial
+    - tengo el estómago revuelto de los nervios del examen
+    - me sudo las manos cuando tengo que hablar en público
+    - siento que algo malo va a pasar en el examen
+    - me paralizo cuando tengo que entregar un trabajo importante
+    - siento un nudo en la garganta antes de los exámenes
+    - me da taquicardia cuando pienso en mis notas
+    - tengo ataques de pánico antes de las exposiciones
+    - no puedo concentrarme porque mi mente no para de preocuparse
+    - me pongo muy nervioso cuando el profesor me pregunta algo
+    - siento que voy a desmayarme en el examen de los nervios
+    - me bloqueo cuando tengo que hablar frente a todos
+    - la preocupación por los exámenes me come por dentro
+
+
+
+- intent: expresar_desmotivacion
+  examples: |
+    - no tengo ganas de estudiar
+    - ya no me importa la universidad
+    - siento que todo es inútil
+    - no encuentro sentido a lo que estudio
+    - no me motiva nada
+    - estoy aburrido de la carrera
+    - siento que elegí mal mi carrera
+    - ya no quiero seguir estudiando
+    - nada me entusiasma
+    - perdí las ganas de todo
+    - me da igual todo
+    - no sé para qué sirve lo que estudio
+    - siento que estoy perdiendo el tiempo
+    - ya no me interesa ningún curso
+    - estoy muy desmotivado
+    - ya no le veo sentido a seguir estudiando
+    - no sé para qué sirve lo que aprendo en la universidad
+    - me da igual si apruebo o no este ciclo
+    - ya no tengo ningún objetivo académico
+    - todo me parece aburrido y sin propósito
+    - estoy pensando seriamente en dejar la universidad
+    - perdí el interés en todos mis cursos este ciclo
+    - siento que estoy perdiendo el tiempo estudiando
+    - ya no me importa sacar buenas notas
+    - nada de lo que estudio me apasiona
+    - quiero abandonar todo y empezar de cero
+    - no encuentro motivación para estudiar nada
+    - me da pereza todo lo relacionado a la universidad
+    - siento que la carrera no es para mí
+
+- intent: expresar_agotamiento
+  examples: |
+    - estoy muy cansado
+    - no puedo más del cansancio
+    - me siento agotado
+    - no dormí nada anoche
+    - llevo días sin dormir bien
+    - estoy exhausto
+    - ya no tengo energía para nada
+    - me siento drenado
+    - el cansancio no me deja estudiar
+    - estoy físicamente y mentalmente agotado
+    - siento que necesito descansar
+    - no doy más del cansancio
+    - me cuesta hasta levantarme
+    - duermo poco y mal
+    - el agotamiento me tiene mal
+    - llevo semanas sin dormir bien por la carga académica
+    - mi cuerpo ya no da más de tanto estudiar
+    - me quedo dormido en clases del cansancio
+    - tengo ojeras y no puedo concentrarme
+    - duermo 3 horas y tengo que levantarme a estudiar
+    - siento el cuerpo pesado todo el tiempo
+    - ya no tengo energía ni para comer bien
+    - el cansancio no me deja pensar con claridad
+    - llego a casa y me caigo del sueño
+    - siento que mi mente está bloqueada de tanto estudiar
+    - me despierto cansado aunque duerma
+    - el agotamiento me tiene sin fuerzas para estudiar
+
+- intent: expresar_soledad
+  examples: |
+    - me siento muy solo
+    - no tengo amigos en la universidad
+    - siento que nadie me entiende
+    - estoy aislado de todos
+    - no tengo con quién hablar
+    - me siento excluido en mi grupo
+    - siento que no encajo en ningún lado
+    - nadie me toma en cuenta
+    - me siento invisible en la universidad
+    - no tengo a nadie cerca
+    - siento que todos tienen amigos menos yo
+    - me cuesta hacer amigos
+    - siempre estoy solo en los trabajos grupales
+    - me siento apartado de todos
+    - la soledad me está afectando mucho
+    - nadie me escribe ni me llama en la universidad
+    - siempre termino solo en los trabajos grupales
+    - no tengo con quién almorzar en la universidad
+    - veo a todos con amigos y yo siempre estoy solo
+    - siento que soy invisible para mis compañeros
+    - nadie me invita a nada
+    - me cuesta hacer amigos desde que entré a la universidad
+    - llego solo a clases y me voy solo
+    - siento que no le importo a nadie aquí
+    - todo el mundo parece tener su grupo menos yo
+    - me siento excluido del salón
+    - no tengo vínculos reales en la universidad
+    - paso los recreos solo sin saber con quién hablar
+    - siento que no encajo con nadie de mi carrera
+    - no tengo a nadie con quien hablar de lo que me pasa
+
+- intent: consultar_horario
+  examples: |
+    - a qué hora atiende bienestar
+    - cuál es el horario de tutoría
+    - cuándo puedo hablar con un tutor
+    - qué días hay atención psicológica
+    - a qué hora abren el servicio de bienestar
+    - cuándo atienden los tutores
+    - en qué horario puedo ir a bienestar
+    - hay atención los sábados
+    - a qué hora puedo ir a hablar con alguien
+    - cuál es el horario de atención
+    - dónde queda bienestar estudiantil
+    - cuándo hay tutoría disponible
+    - a qué hora cierran bienestar
+    - hay atención virtual disponible
+    - cuándo puedo pedir una cita con el psicólogo
+
+- intent: consultar_becas
+  examples: |
+    - cómo puedo acceder a una beca
+    - qué becas hay disponibles
+    - cuáles son los requisitos para la beca
+    - hay becas para estudiantes con bajo rendimiento
+    - cómo solicito una beca
+    - perdí la beca qué hago
+    - hay apoyo económico para estudiantes
+    - cuándo es la convocatoria de becas
+    - qué puntaje necesito para mantener la beca
+    - hay becas de alimentación
+    - cómo renuevo mi beca
+    - bajé el promedio y perdí la beca
+    - hay algún apoyo financiero para estudiantes
+    - dónde me informo sobre becas
+    - qué pasa si jalo un curso con beca
+
+- intent: pedir_apoyo_emocional
+  examples: |
+    - necesito hablar con alguien
+    - me siento muy mal y no sé qué hacer
+    - necesito apoyo
+    - quiero que me ayuden
+    - estoy pasando un momento muy difícil
+    - necesito orientación
+    - no sé a quién recurrir
+    - quiero ayuda psicológica
+    - necesito que alguien me escuche
+    - estoy en un momento muy bajo
+    - me gustaría hablar con un profesional
+    - necesito apoyo urgente
+    - quiero hablar con el psicólogo de la universidad
+    - estoy muy mal emocionalmente
+    - necesito ayuda no sé qué hacer
