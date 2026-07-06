@@ -1,0 +1,126 @@
+version: "3.1"
+nlu:
+- intent: despedirse
+  examples: |
+    - me voy
+    - nos vemos
+    - cuídate
+- intent: expresar_bienestar
+  examples: |
+    - me siento muy bien hoy
+    - estoy bien
+    - estoy muy bien gracias
+- intent: consultar_horario
+  examples: |
+    - dónde queda bienestar estudiantil
+    - cuál es el horario de atención
+    - cuándo puedo hablar con un tutor
+- intent: consultar_becas
+  examples: |
+    - hay apoyo económico para estudiantes
+    - perdí la beca qué hago
+    - cómo solicito una beca
+- intent: negar
+  examples: |
+    - no creo
+    - prefiero no
+    - no
+    - nel
+    - no quiero hablar de eso
+- intent: saludar
+  examples: |
+    - hola
+    - holi
+    - hola Apolo cómo estás
+    - qué tal Apolo
+    - hola quiero contarte algo
+- intent: afirmar
+  examples: |
+    - está bien
+    - por supuesto
+    - entendido
+    - sip
+    - dale
+- intent: expresar_soledad
+  examples: |
+    - la soledad me está afectando mucho
+    - me siento muy solo
+    - todo el mundo parece tener su grupo menos yo
+    - siento que soy invisible para mis compañeros
+    - me siento excluido del salón
+    - no tengo vínculos reales en la universidad
+- intent: pedir_apoyo_emocional
+  examples: |
+    - necesito orientación
+    - me gustaría que alguien me ayudara a procesar lo que siento
+    - quiero que me ayuden
+    - necesito apoyo
+    - necesito orientación psicológica urgente
+    - estoy en un momento muy bajo
+- intent: out_of_scope
+  examples: |
+    - quién escribió Cien años de soledad
+    - cuál es la capital de Francia
+    - qué marca de laptop es mejor
+    - dime el resultado de un partido de fútbol
+    - cuál es la mejor película del año
+    - qué significa esa palabra en inglés
+- intent: expresar_miedo_academico
+  examples: |
+    - tengo nervios por la exposición de mañana
+    - me da miedo el examen de mañana
+    - me paralizo cuando tengo que entregar un trabajo importante
+    - me pongo muy nervioso cuando el profesor me pregunta algo
+    - siento que voy a reprobar
+    - tengo tiempo de sobra para estudiar, pero solo pensar en el examen me da pánico
+    - me da miedo perder la beca
+- intent: expresar_desmotivacion
+  examples: |
+    - me da igual si apruebo o no este ciclo
+    - me da igual todo
+    - siento que estoy perdiendo el tiempo estudiando
+    - no sé para qué sirve lo que aprendo en la universidad
+    - no es por un examen puntual, es la carrera en general
+    - perdí el interés en todos mis cursos este ciclo
+    - no encuentro sentido a lo que estudio
+    - desde el inicio del semestre vengo perdiendo el interés
+- intent: expresar_estres_academico
+  examples: |
+    - no me preocupa reprobar, me preocupa no llegar a hacer todo a tiempo
+    - me siento agobiado con los exámenes
+    - no me alcanza el tiempo para estudiar todo
+    - tengo demasiadas tareas y no llego
+    - no llego a estudiar todo
+    - me está yendo muy mal en los cursos
+    - siento que no me alcanza el tiempo para estudiar
+    - estoy abrumado con la cantidad de tareas que tengo
+- intent: expresar_agotamiento
+  examples: |
+    - el cuerpo me pide descanso después de tantas horas seguidas estudiando
+    - no puedo más del cansancio
+    - duermo 3 horas y tengo que levantarme a estudiar
+    - me despierto cansado aunque duerma
+    - si durmiera más probablemente me sentiría mejor
+    - no doy más del cansancio
+    - no estoy triste, simplemente mi cuerpo no da más de tanto cansancio
+    - ya no tengo energía ni para comer bien
+- intent: expresar_tristeza
+  examples: |
+    - no es que tenga sueño ni esté cansada, es algo que siento por dentro
+    - estoy muy deprimido y no sé cómo salir
+    - me rompe que nadie note lo mal que estoy
+    - me siento roto por dentro
+    - siento que todo está oscuro a mi alrededor
+    - es algo emocional, no físico, simplemente estoy mal
+    - no es que no quiera estudiar, simplemente me siento mal sin razón clara
+    - no tiene que ver con los exámenes, es algo que siento igual sin ellos
+    - hoy lloré solo en mi cuarto por horas
+    - ya no disfruto nada de lo que antes me gustaba
+- regex: pedir_apoyo_emocional
+  examples: |
+    - (cita|consulta) (con|de) (bienestar|psic[óo]log[oa])
+    - (necesito|quiero|quisiera|me gustar[íi]a) (hablar|conversar) con (alguien|un profesional|un psic[óo]logo|un especialista)
+    - ayuda psicol[óo]gica
+    - momento (muy )?(dif[íi]cil|bajo)
+    - necesita(s)? (hablar|ayuda)
+    - no s[ée] a qui[ée]n recurrir

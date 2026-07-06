@@ -7,6 +7,10 @@ language: es
 pipeline:
   - name: WhitespaceTokenizer
   - name: RegexFeaturizer
+  - name: RegexEntityExtractor
+    case_sensitive: false
+    use_lookup_tables: true
+    use_regexes: true
   - name: LexicalSyntacticFeaturizer
   - name: CountVectorsFeaturizer
   - name: CountVectorsFeaturizer
@@ -19,6 +23,13 @@ pipeline:
   - name: DIETClassifier
     epochs: 100
     constrain_similarities: true
+    random_seed: 42
+    # Holdout interno de entrenamiento (distinto del train_test_split/ ya usado para
+    # el reporte final) — sirve solo para trazar train vs. validation por época.
+    evaluate_every_number_of_epochs: 5
+    evaluate_on_number_of_examples: 60
+    tensorboard_log_directory: ".tensorboard_logs/diet"
+    tensorboard_log_level: "epoch"
   - name: EntitySynonymMapper
   - name: ResponseSelector
     epochs: 100
@@ -30,9 +41,11 @@ pipeline:
 policies:
   - name: MemoizationPolicy
   - name: RulePolicy
-  - name: UnexpecTEDIntentPolicy
-    max_history: 5
-    epochs: 100
+  # UnexpecTEDIntentPolicy removida: es experimental (marcada así por el propio
+  # Rasa) y con un dataset de dialogo chico (~21 stories, 13 test stories)
+  # generaba falsos positivos de "action_unlikely_intent" ante turnos válidos
+  # y consecutivos del mismo tipo (ej. dos mensajes académicos seguidos),
+  # cuya acción por defecto es silenciosa — rompía la continuidad conversacional.
   - name: TEDPolicy
     max_history: 5
     epochs: 100

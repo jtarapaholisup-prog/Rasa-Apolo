@@ -1,91 +1,104 @@
-#### This file contains tests to evaluate that your bot behaves as expected.
-#### If you want to learn more, please see the docs: https://rasa.com/docs/rasa/testing-your-assistant
-
 stories:
-- story: happy path 1
-  steps:
-  - user: |
-      hello there!
-    intent: greet
-  - action: utter_greet
-  - user: |
-      amazing
-    intent: mood_great
-  - action: utter_happy
 
-- story: happy path 2
+- story: test estres con tecnica
   steps:
   - user: |
-      hello there!
-    intent: greet
-  - action: utter_greet
+      estoy muy estresado con los parciales
+    intent: expresar_estres_academico
+  - action: action_respuesta_estres
   - user: |
-      amazing
-    intent: mood_great
-  - action: utter_happy
-  - user: |
-      bye-bye!
-    intent: goodbye
-  - action: utter_goodbye
+      sí
+    intent: afirmar
+  - action: utter_tecnica_respiracion
 
-- story: sad path 1
+- story: test miedo academico
   steps:
   - user: |
-      hello
-    intent: greet
-  - action: utter_greet
-  - user: |
-      not good
-    intent: mood_unhappy
-  - action: utter_cheer_up
-  - action: utter_did_that_help
-  - user: |
-      yes
-    intent: affirm
-  - action: utter_happy
+      tengo miedo de jalar el curso
+    intent: expresar_miedo_academico
+  - action: action_respuesta_miedo
 
-- story: sad path 2
+- story: test tristeza
   steps:
   - user: |
-      hello
-    intent: greet
-  - action: utter_greet
-  - user: |
-      not good
-    intent: mood_unhappy
-  - action: utter_cheer_up
-  - action: utter_did_that_help
-  - user: |
-      not really
-    intent: deny
-  - action: utter_goodbye
+      hoy lloré solo en mi cuarto
+    intent: expresar_tristeza
+  - action: action_respuesta_tristeza
 
-- story: sad path 3
+- story: test saludo y despedida
   steps:
   - user: |
-      hi
-    intent: greet
-  - action: utter_greet
+      hola
+    intent: saludar
+  - action: utter_saludo
   - user: |
-      very terrible
-    intent: mood_unhappy
-  - action: utter_cheer_up
-  - action: utter_did_that_help
+      chau
+    intent: despedirse
+  - action: utter_despedida
+
+- story: test consulta horario
+  steps:
+  - user: |
+      a qué hora atiende bienestar
+    intent: consultar_horario
+  - action: utter_horario_bienestar
+
+- story: test consulta becas
+  steps:
+  - user: |
+      qué becas hay disponibles
+    intent: consultar_becas
+  - action: utter_becas
+
+- story: test desmotivacion
+  steps:
+  - user: |
+      ya no me importa la universidad
+    intent: expresar_desmotivacion
+  - action: action_respuesta_desmotivacion
+
+- story: test agotamiento
+  steps:
+  - user: |
+      estoy muy cansado y no dormí nada anoche
+    intent: expresar_agotamiento
+  - action: action_respuesta_agotamiento
+
+- story: test soledad
+  steps:
+  - user: |
+      me siento muy solo en la universidad
+    intent: expresar_soledad
+  - action: action_respuesta_soledad
+
+- story: test bienestar
+  steps:
+  - user: |
+      me siento muy bien hoy
+    intent: expresar_bienestar
+  - action: utter_bienestar
+
+- story: test afirmar y negar
+  steps:
+  - user: |
+      estoy muy estresado con los parciales
+    intent: expresar_estres_academico
+  - action: action_respuesta_estres
   - user: |
       no
-    intent: deny
-  - action: utter_goodbye
+    intent: negar
+  - action: utter_seguir_escuchando
 
-- story: say goodbye
+- story: test pedir apoyo emocional
   steps:
   - user: |
-      bye-bye!
-    intent: goodbye
-  - action: utter_goodbye
+      necesito hablar con alguien, no sé a quién recurrir
+    intent: pedir_apoyo_emocional
+  - action: utter_apoyo_profesional
 
-- story: bot challenge
+- story: test fuera de dominio
   steps:
   - user: |
-      are you a bot?
-    intent: bot_challenge
-  - action: utter_iamabot
+      cuál es la capital de Francia
+    intent: out_of_scope
+  - action: utter_fuera_de_dominio

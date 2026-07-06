@@ -9,13 +9,18 @@ intents:
   - expresar_tristeza
   - expresar_estres_academico
   - expresar_miedo_academico
-  - expresar_ansiedad
   - expresar_desmotivacion
   - expresar_agotamiento
   - expresar_soledad
   - consultar_horario
   - consultar_becas
   - pedir_apoyo_emocional
+  - out_of_scope
+  - pedir_horario_estudio
+
+entities:
+  - dia
+  - hora
 
 slots:
   emocion_detectada:
@@ -24,7 +29,140 @@ slots:
     mappings:
     - type: custom
 
+  # Personalización — llenados por action_session_start desde metadata.user_context
+  # (lo manda el backend FastAPI, ver services/personalization_context.py).
+  # influence_conversation: false porque solo se usan para rellenar texto de
+  # respuestas, no deben afectar la clasificación de intents ni las políticas.
+  nombre:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+  carrera:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+  ciclo:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+  cursos_riesgo:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+  proxima_clase:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+  ultimo_animo:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+
+  # Continuidad entre turnos — guarda si el último tema fue "academico" o
+  # "emocional" para que las respuestas reconozcan cuando el usuario sigue
+  # con lo mismo en vez de empezar cada respuesta de cero (ver actions.py).
+  ultimo_tema:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+
+  # Horario de estudio por chat — capturan día/hora si el usuario los menciona
+  # explícitamente (ej. "los miércoles a las 5pm"); si no, action_proponer_horario_estudio
+  # calcula un hueco real del horario del estudiante (ver actions.py).
+  dia_estudio:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: dia
+  hora_estudio:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: hora
+  duracion_estudio:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: duracion
+  propuesta_horario:
+    type: text
+    influence_conversation: false
+    initial_value: ""
+    mappings:
+    - type: custom
+  # influence_conversation: true (a diferencia de los slots cosméticos de arriba)
+  # — las reglas usan slot_was_set sobre estos dos para decidir la siguiente
+  # acción, así que la política de diálogo SÍ necesita ver su valor.
+  acepta_oferta:
+    type: bool
+    influence_conversation: true
+    mappings:
+    - type: from_intent
+      intent: afirmar
+      value: true
+      conditions:
+      - active_loop: ofrecer_horario_form
+        requested_slot: acepta_oferta
+    - type: from_intent
+      intent: negar
+      value: false
+      conditions:
+      - active_loop: ofrecer_horario_form
+        requested_slot: acepta_oferta
+  confirmado:
+    type: bool
+    influence_conversation: true
+    mappings:
+    - type: from_intent
+      intent: afirmar
+      value: true
+      conditions:
+      - active_loop: confirmar_horario_form
+        requested_slot: confirmado
+    - type: from_intent
+      intent: negar
+      value: false
+      conditions:
+      - active_loop: confirmar_horario_form
+        requested_slot: confirmado
+
+forms:
+  ofrecer_horario_form:
+    required_slots:
+      - acepta_oferta
+  confirmar_horario_form:
+    required_slots:
+      - confirmado
+
 responses:
+  utter_ask_ofrecer_horario_form_acepta_oferta:
+  - text: "¿Te ayudo a armar eso ahora?"
+
+  utter_ask_confirmar_horario_form_confirmado:
+  - text: "¿Lo agrego así a tu horario?"
+
+  utter_cierre_oferta_horario:
+  - text: "Está bien, dime cuando quieras intentarlo."
+
+  utter_cierre_horario_rechazado:
+  - text: "Sin problema, podemos intentar con otro horario más adelante."
   utter_tecnica_respiracion:
   - text: "Probemos una técnica de respiración. Inhala lentamente
            por 4 segundos, retén el aire 4 segundos y exhala
@@ -32,7 +170,7 @@ responses:
            ¿Te ayudó a sentirte un poco más tranquilo?"
 
   utter_validar_emocion:
-  - text: "Lo que sientes es completamente válido. Todos pasamos
+  - text: "Lo que sientes es completamente válido{nombre}. Todos pasamos
            por momentos difíciles y reconocer cómo nos sentimos
            es el primer paso para mejorar.
            ¿Hay algo concreto que pueda ayudarte hoy?"
@@ -71,21 +209,21 @@ responses:
            ¿Te gustaría saber más sobre esas actividades?"
 
   utter_seguir_escuchando:
-  - text: "Está bien, no tienes que resolver nada ahora mismo.
+  - text: "Está bien{nombre}, no tienes que resolver nada ahora mismo.
            Estoy aquí para escucharte. Cuéntame más sobre
            cómo te sientes."
 
   utter_saludo:
-  - text: "Hola, soy Apolo. Estoy aquí para acompañarte.
+  - text: "Hola{nombre}, soy Apolo. Estoy aquí para acompañarte.
            ¿Cómo te sientes hoy?"
 
   utter_despedida:
-  - text: "Fue un placer acompañarte. Recuerda que
-           puedes volver cuando lo necesites. ¡Cuídate!"
+  - text: "Cuídate mucho{nombre}, fue un placer acompañarte hoy.
+           Vuelve cuando lo necesites."
 
   utter_bienestar:
-  - text: "Me alegra mucho escuchar eso. Mantener ese
-           estado de ánimo positivo es muy importante.
+  - text: "Qué bueno escuchar eso{nombre}, me alegra mucho.
+           Mantener ese estado de ánimo positivo es muy importante.
            ¿Hay algo en lo que pueda ayudarte hoy?"
 
   utter_horario_bienestar:
@@ -102,7 +240,7 @@ responses:
 
   utter_apoyo_profesional:
   - text: "Entiendo que estás pasando por un momento
-           difícil. Te recomiendo hablar con un
+           difícil{nombre}. Te recomiendo hablar con un
            profesional del servicio de Bienestar
            Estudiantil. No tienes que pasar por esto
            solo. ¿Quieres que te dé más información?"
@@ -110,7 +248,13 @@ responses:
   utter_default:
   - text: "Entiendo. ¿Puedes contarme un poco más
            sobre cómo te sientes?"
-           
+
+  utter_fuera_de_dominio:
+  - text: "Estoy hecho para acompañarte en lo académico
+           y emocional — eso que preguntas se sale de lo
+           que puedo ayudarte. ¿Hay algo de cómo te sientes
+           o de tu vida universitaria en lo que pueda apoyarte?"
+
   utter_info_bienestar:
   - text: "Puedes contactar al servicio de Bienestar Estudiantil
            directamente en la oficina de tu facultad de lunes a
@@ -119,13 +263,17 @@ responses:
            Recuerda que es completamente confidencial."
 
 actions:
+  - action_session_start
   - action_respuesta_estres
   - action_respuesta_tristeza
   - action_respuesta_miedo
-  - action_respuesta_ansiedad
   - action_respuesta_desmotivacion
   - action_respuesta_agotamiento
   - action_respuesta_soledad
+  - action_proponer_horario_estudio
+  - action_submit_confirmar_horario
+  - action_cerrar_oferta_horario
+  - action_cerrar_horario_rechazado
   - utter_saludo
   - utter_despedida
   - utter_bienestar
@@ -133,6 +281,7 @@ actions:
   - utter_becas
   - utter_apoyo_profesional
   - utter_default
+  - utter_fuera_de_dominio
   - utter_tecnica_respiracion
   - utter_validar_emocion
   - utter_consejo_estudio
@@ -141,6 +290,10 @@ actions:
   - utter_consejo_motivacion
   - utter_consejo_conexion
   - utter_seguir_escuchando
+  - utter_ask_ofrecer_horario_form_acepta_oferta
+  - utter_ask_confirmar_horario_form_confirmado
+  - utter_cierre_oferta_horario
+  - utter_cierre_horario_rechazado
 
 session_config:
   session_expiration_time: 60

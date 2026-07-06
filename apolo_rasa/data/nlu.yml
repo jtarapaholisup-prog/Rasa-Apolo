@@ -72,6 +72,12 @@ nlu:
     - sí gracias
     - entendido
     - perfecto
+    - sí un poco
+    - algo ayudó
+    - creo que sí
+    - tal vez sí me sirvió
+    - sí más o menos
+    - me sirvió un poco eso
 
 - intent: negar
   examples: |
@@ -90,6 +96,12 @@ nlu:
     - todavía no
     - no está bien
     - no es correcto
+    - la verdad no mucho
+    - no realmente
+    - sigo igual
+    - no cambió nada
+    - no me sirvió de mucho
+    - sigo sintiéndome igual
 
 - intent: expresar_bienestar
   examples: |
@@ -141,6 +153,24 @@ nlu:
     - me rompe que nadie note lo mal que estoy
     - no tengo esperanza de que las cosas mejoren
     - me siento completamente derrumbado
+    - me siento triste sin que haya pasado nada en particular
+    - no hay un motivo claro pero me siento muy mal
+    - lloro y ni yo sé bien por qué
+    - es una tristeza que no tiene que ver con estar cansado
+    - dormí bien pero igual me siento fatal por dentro
+    - no es cansancio, es como un vacío que no entiendo
+    - aunque descanse sigo sintiéndome así de mal
+    - es algo emocional, no físico, simplemente estoy mal
+    - no es que tenga sueño ni esté cansada, es algo que siento por dentro
+    - no tiene que ver con los exámenes, es algo que siento igual sin ellos
+    - no es que no quiera estudiar, simplemente me siento mal sin razón clara
+    - aunque me fuera bien en los cursos creo que me sentiría igual de triste
+    - he dormido bien estos días y aun así sigo sintiéndome vacía por dentro
+    - no estoy estresada por la universidad, es algo más profundo que eso
+    - llevo semanas sintiéndome triste, no es solo el cansancio de esta semana
+    - aunque durmiera 10 horas seguidas creo que seguiría sintiéndome así
+    - no es mi cuerpo el que está cansado, es algo dentro de mí que duele
+    - he descansado este fin de semana y la tristeza sigue igual de fuerte
 
 - intent: expresar_estres_academico
   examples: |
@@ -174,25 +204,21 @@ nlu:
     - no duermo bien de la cantidad de cosas que tengo pendientes
     - siento que me falta tiempo para todo lo académico
     - estoy a punto de colapsar con tanto estudio
+    - justo ahora tengo demasiado que entregar esta semana
+    - en este momento siento que no llego con los plazos
+    - esta semana en particular está siendo insostenible
+    - este examen específico me tiene muy presionado
+    - hoy y mañana tengo que entregar tres trabajos seguidos
+    - ahora mismo no doy abasto con los plazos de entrega
+    - no estoy triste, es que literalmente no me alcanza el tiempo para todo
+    - no es miedo a fallar, es que tengo demasiadas cosas que entregar a la vez
+    - el problema no es un examen en particular, es la cantidad de cosas juntas
+    - no me preocupa reprobar, me preocupa no llegar a hacer todo a tiempo
+    - no es un examen el que me agobia, es la acumulación de todo el ciclo
 
 - intent: expresar_miedo_academico
   examples: |
     - tengo miedo de jalar el curso
-    - me da miedo el examen de mañana
-    - no sé si voy a aprobar
-    - le tengo terror a los exámenes
-    - me paralizo cuando tengo que dar un examen
-    - siento que voy a reprobar
-    - me da pánico hablar en público en clase
-    - tengo miedo de decepcionar a mis papás
-    - me da miedo perder la beca
-    - no quiero jalar porque pierdo la matrícula
-    - me aterra no poder graduarme
-    - el examen me tiene con miedo
-    - tengo nervios por la exposición de mañana
-    - me da pavor el parcial
-    - siento pánico cada vez que hay examen
-        - tengo miedo de jalar el curso
     - me da miedo el examen de mañana
     - no sé si voy a aprobar
     - le tengo terror a los exámenes
@@ -222,8 +248,10 @@ nlu:
     - siento que voy a desmayarme en el examen de los nervios
     - me bloqueo cuando tengo que hablar frente a todos
     - la preocupación por los exámenes me come por dentro
-
-
+    - no es que tenga mucha carga, es que ese examen específico me paraliza de miedo
+    - tengo tiempo de sobra para estudiar, pero solo pensar en el examen me da pánico
+    - no es la cantidad de trabajo, es el miedo a quedar mal frente a todos
+    - no son muchos exámenes, es uno solo el que me tiene así de nervioso
 
 - intent: expresar_desmotivacion
   examples: |
@@ -256,6 +284,16 @@ nlu:
     - no encuentro motivación para estudiar nada
     - me da pereza todo lo relacionado a la universidad
     - siento que la carrera no es para mí
+    - en general ya nada de la carrera me llama la atención
+    - desde hace meses vengo sintiendo que esto no es para mí
+    - no es por un examen puntual, es la carrera en general
+    - llevo todo el ciclo sintiéndome así, no es de un día
+    - desde el inicio del semestre vengo perdiendo el interés
+    - no es por una entrega específica, es la carrera completa
+    - no estoy estresada ni triste, simplemente ya no le encuentro sentido a nada
+    - no es que tenga mucha carga académica, es que perdí las ganas de hacer algo
+    - tengo tiempo de sobra, pero no encuentro motivo para usarlo en estudiar
+    - no me falta tiempo ni me va mal, es que ya no me importa cómo me vaya
 
 - intent: expresar_agotamiento
   examples: |
@@ -286,6 +324,20 @@ nlu:
     - siento que mi mente está bloqueada de tanto estudiar
     - me despierto cansado aunque duerma
     - el agotamiento me tiene sin fuerzas para estudiar
+    - estoy cansado porque llevo varios días durmiendo poco
+    - el cuerpo me pide descanso después de tantas horas seguidas estudiando
+    - físicamente ya no puedo más, necesito dormir
+    - si durmiera más probablemente me sentiría mejor
+    - es puro cansancio físico, no es que esté triste
+    - llevo toda la semana sin parar y mi cuerpo lo siente
+    - necesito horas de sueño, no es un tema emocional
+    - el agotamiento es físico, después de descansar se me pasa
+    - no estoy triste, simplemente mi cuerpo no da más de tanto cansancio
+    - no es un tema emocional, es que necesito dormir y ya
+    - si descanso un par de días se me pasa, no es algo que me tenga mal por dentro
+    - emocionalmente estoy bien, solo necesito dormir más horas
+    - no tengo nada triste en la cabeza, simplemente el cuerpo me pide descanso
+    - si durmiera mejor esta sensación de cansancio desaparecería por completo
 
 - intent: expresar_soledad
   examples: |
@@ -373,3 +425,160 @@ nlu:
     - quiero hablar con el psicólogo de la universidad
     - estoy muy mal emocionalmente
     - necesito ayuda no sé qué hacer
+    - siento que ya no puedo solo con esto, necesito ayuda
+    - alguien podría orientarme, no sé qué hacer
+    - me siento mal y quisiera hablar con alguien de bienestar estudiantil
+    - necesito que me ayuden a manejar esto que siento
+    - podrían darme una cita con un psicólogo
+    - ya no aguanto esto solo, necesito apoyo profesional
+    - busco ayuda porque no estoy bien
+    - quiero conversar con alguien capacitado sobre cómo me siento
+    - necesito orientación psicológica urgente
+    - no encuentro a quién pedirle ayuda con esto
+    - me gustaría que alguien me ayudara a procesar lo que siento
+    - no estoy bien y quisiera una consulta con bienestar estudiantil
+    - necesito hablar con un especialista, esto ya me supera
+    - me siento desbordado, podrías conectarme con alguien que me pueda ayudar
+    - siento que necesito ayuda profesional, no solo hablar contigo
+
+- regex: pedir_apoyo_emocional
+  examples: |
+    - necesita(s)? (hablar|ayuda)
+    - no s[ée] a qui[ée]n recurrir
+    - ayuda psicol[óo]gica
+    - momento (muy )?(dif[íi]cil|bajo)
+    - (necesito|quiero|quisiera|me gustar[íi]a) (hablar|conversar) con (alguien|un profesional|un psic[óo]logo|un especialista)
+    - (cita|consulta) (con|de) (bienestar|psic[óo]log[oa])
+
+- intent: out_of_scope
+  examples: |
+    - cuál es la capital de Francia
+    - qué hora es
+    - cuál es el clima hoy
+    - quién ganó el partido de ayer
+    - cuéntame un chiste
+    - quién es el presidente del Perú
+    - cómo se prepara un ceviche
+    - cuál es la mejor película del año
+    - qué opinas de la política
+    - puedes recomendarme una serie
+    - cuánto es 25 más 37
+    - qué significa esa palabra en inglés
+    - cuál es la capital de Japón
+    - dime el resultado de un partido de fútbol
+    - puedes ayudarme a programar en Python
+    - qué canción me recomiendas
+    - cuál es la fecha de hoy
+    - cómo llego al centro comercial más cercano
+    - cuál es la capital de Alemania
+    - quién escribió Cien años de soledad
+    - cuántos planetas tiene el sistema solar
+    - cómo se dice gracias en japonés
+    - cuál es el equipo de fútbol más ganador del Perú
+    - qué receta me recomiendas para la cena
+    - cuál es el precio del dólar hoy
+    - puedes contarme sobre historia universal
+    - qué película están dando en el cine
+    - cómo instalo una aplicación en mi celular
+    - cuál es la distancia entre Lima y Cusco
+    - recomiéndame un libro de ciencia ficción
+    - qué marca de laptop es mejor
+
+- intent: pedir_horario_estudio
+  examples: |
+    - ayúdame a organizar mi tiempo de estudio
+    - puedes ayudarme a armar un horario de estudio
+    - quiero organizar cuándo voy a estudiar
+    - ayúdame a planificar mis horas de estudio
+    - necesito organizar mejor mi semana para estudiar
+    - me gustaría armar un horario para estudiar
+    - puedes ayudarme a usar mejor mi tiempo libre para estudiar
+    - quiero un plan de estudio según mi horario de clases
+    - necesito un plan para estudiar para los finales
+    - quiero organizarme para estudiar estos finales
+    - necesito ordenarme con los estudios esta semana
+    - cuántas horas me recomiendas estudiar
+    - cuánto tiempo debería estudiar
+    - cuánto tiempo necesito para estudiar
+    - cuánto tiempo le dedico a cada curso
+    - qué tanto debo estudiar esta semana
+    - cuántas horas son suficientes para estudiar
+    - cuánto debería estudiar por día
+    - ayúdame a estudiar los [miércoles](dia) a las [5pm](hora)
+    - quiero estudiar los [lunes](dia) a las [3 de la tarde](hora)
+    - puedes agregarme un bloque de estudio el [jueves](dia) a las [6pm](hora)
+    - ayúdame a organizar mi tiempo el [viernes](dia) a las [4pm](hora)
+    - quiero estudiar [martes](dia) a las [17:00](hora)
+    - agrégame una hora de estudio el [sábado](dia) a las [10am](hora)
+    - necesito un espacio para estudiar Cálculo los [martes](dia) en la tarde
+    - quisiera estudiar el [miércoles](dia)
+    - quiero estudiar los [martes](dia)
+    - el [jueves](dia) tengo libre para estudiar
+    - puedo estudiar el [viernes](dia)
+    - tengo libre el [lunes](dia) para estudiar
+    - ponme algo el [sábado](dia)
+    - quisiera estudiar el [miércoles](dia) [2 horas](duracion)
+    - quiero estudiar [lunes](dia) [una hora](duracion)
+    - ponme [3 horas](duracion) de estudio el [jueves](dia)
+    - el [viernes](dia) quiero estudiar [hora y media](duracion)
+    - agrégame [90 minutos](duracion) de estudio el [martes](dia)
+    - quiero estudiar [2 horas](duracion) esta semana
+    - agrégame un bloque de [una hora y media](duracion)
+    - mejor el [martes](dia)
+    - prefiero el [miércoles](dia)
+    - qué tal el [jueves](dia)
+    - mejor [viernes](dia)
+    - el [lunes](dia) mejor
+    - entonces el [lunes](dia)
+    - qué tal mejor el [sábado](dia)
+
+- regex: dia
+  examples: |
+    - lunes
+    - martes
+    - mi[ée]rcoles
+    - jueves
+    - viernes
+    - s[áa]bado
+    - domingo
+
+- regex: hora
+  examples: |
+    - \d{1,2}:\d{2}
+    - \d{1,2}\s?(am|pm)
+    - a las \d{1,2}
+    - \d{1,2} de la (ma[ñn]ana|tarde|noche)
+
+- regex: duracion
+  examples: |
+    - \d+\s*horas?
+    - una hora
+    - dos horas
+    - tres horas
+    - hora y media
+    - \d+\s*minutos?
+    - media hora
+
+- synonym: "0"
+  examples: |
+    - lunes
+- synonym: "1"
+  examples: |
+    - martes
+- synonym: "2"
+  examples: |
+    - miércoles
+    - miercoles
+- synonym: "3"
+  examples: |
+    - jueves
+- synonym: "4"
+  examples: |
+    - viernes
+- synonym: "5"
+  examples: |
+    - sábado
+    - sabado
+- synonym: "6"
+  examples: |
+    - domingo

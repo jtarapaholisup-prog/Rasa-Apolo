@@ -1,0 +1,150 @@
+{
+  "expresar_desmotivacion": {
+    "precision": 0.7,
+    "recall": 0.875,
+    "f1-score": 0.7777777777777777,
+    "support": 8,
+    "confused_with": {
+      "negar": 1
+    }
+  },
+  "consultar_horario": {
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.8,
+    "support": 3,
+    "confused_with": {
+      "pedir_apoyo_emocional": 1
+    }
+  },
+  "negar": {
+    "precision": 0.75,
+    "recall": 0.6,
+    "f1-score": 0.6666666666666665,
+    "support": 5,
+    "confused_with": {
+      "expresar_desmotivacion": 1,
+      "afirmar": 1
+    }
+  },
+  "afirmar": {
+    "precision": 0.75,
+    "recall": 0.6,
+    "f1-score": 0.6666666666666665,
+    "support": 5,
+    "confused_with": {
+      "saludar": 1,
+      "expresar_bienestar": 1
+    }
+  },
+  "pedir_apoyo_emocional": {
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1-score": 0.7499999999999999,
+    "support": 6,
+    "confused_with": {}
+  },
+  "expresar_estres_academico": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1-score": 0.8571428571428571,
+    "support": 8,
+    "confused_with": {
+      "expresar_miedo_academico": 1,
+      "expresar_desmotivacion": 1
+    }
+  },
+  "out_of_scope": {
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "f1-score": 0.9090909090909091,
+    "support": 6,
+    "confused_with": {
+      "expresar_soledad": 1
+    }
+  },
+  "expresar_miedo_academico": {
+    "precision": 0.75,
+    "recall": 0.8571428571428571,
+    "f1-score": 0.7999999999999999,
+    "support": 7,
+    "confused_with": {
+      "consultar_becas": 1
+    }
+  },
+  "expresar_bienestar": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.6666666666666666,
+    "support": 3,
+    "confused_with": {
+      "pedir_apoyo_emocional": 1
+    }
+  },
+  "despedirse": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 3,
+    "confused_with": {}
+  },
+  "saludar": {
+    "precision": 0.8333333333333334,
+    "recall": 1.0,
+    "f1-score": 0.9090909090909091,
+    "support": 5,
+    "confused_with": {}
+  },
+  "expresar_agotamiento": {
+    "precision": 0.7272727272727273,
+    "recall": 1.0,
+    "f1-score": 0.8421052631578948,
+    "support": 8,
+    "confused_with": {}
+  },
+  "consultar_becas": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 3,
+    "confused_with": {}
+  },
+  "expresar_tristeza": {
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1-score": 0.5714285714285715,
+    "support": 10,
+    "confused_with": {
+      "expresar_agotamiento": 3,
+      "pedir_apoyo_emocional": 1
+    }
+  },
+  "expresar_soledad": {
+    "precision": 0.8333333333333334,
+    "recall": 0.8333333333333334,
+    "f1-score": 0.8333333333333334,
+    "support": 6,
+    "confused_with": {
+      "pedir_apoyo_emocional": 1
+    }
+  },
+  "accuracy": 0.7906976744186046,
+  "macro avg": {
+    "precision": 0.8240404040404042,
+    "recall": 0.8054761904761906,
+    "f1-score": 0.7938074985443407,
+    "support": 86
+  },
+  "weighted avg": {
+    "precision": 0.8277307963354475,
+    "recall": 0.7906976744186046,
+    "f1-score": 0.7821928853140604,
+    "support": 86
+  },
+  "micro avg": {
+    "precision": 0.7906976744186046,
+    "recall": 0.7906976744186046,
+    "f1-score": 0.7906976744186046,
+    "support": 86
+  }
+}

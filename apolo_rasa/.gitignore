@@ -1,0 +1,4 @@
+.rasa/
+venv
+EVALUACION.md
+motor2_logs.csv

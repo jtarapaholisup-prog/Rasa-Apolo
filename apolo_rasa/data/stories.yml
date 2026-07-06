@@ -102,30 +102,6 @@ stories:
   - intent: negar
   - action: utter_apoyo_profesional
 
-# ── ANSIEDAD ──────────────────────────────────────────────────────────────────
-
-- story: ansiedad con tecnica y cierre
-  steps:
-  - intent: saludar
-  - action: utter_saludo
-  - intent: expresar_ansiedad
-  - action: action_respuesta_ansiedad
-  - intent: afirmar
-  - action: utter_tecnica_respiracion
-  - intent: afirmar
-  - action: utter_consejo_habitos
-  - intent: despedirse
-  - action: utter_despedida
-
-- story: ansiedad seguida de miedo
-  steps:
-  - intent: expresar_ansiedad
-  - action: action_respuesta_ansiedad
-  - intent: expresar_miedo_academico
-  - action: action_respuesta_miedo
-  - intent: afirmar
-  - action: utter_apoyo_profesional
-
 # ── AGOTAMIENTO ───────────────────────────────────────────────────────────────
 
 - story: agotamiento con consejo de descanso
@@ -139,23 +115,18 @@ stories:
   - intent: despedirse
   - action: utter_despedida
 
-- story: agotamiento seguido de ansiedad por examen
-  steps:
-  - intent: expresar_agotamiento
-  - action: action_respuesta_agotamiento
-  - intent: expresar_ansiedad
-  - action: action_respuesta_ansiedad
-  - intent: afirmar
-  - action: utter_tecnica_respiracion
-
-- story: agotamiento seguido de miedo academico
+- story: agotamiento seguido de miedo academico con tecnica y consejo
   steps:
   - intent: expresar_agotamiento
   - action: action_respuesta_agotamiento
   - intent: expresar_miedo_academico
   - action: action_respuesta_miedo
   - intent: afirmar
+  - action: utter_tecnica_respiracion
+  - intent: afirmar
   - action: utter_consejo_estudio
+  - intent: despedirse
+  - action: utter_despedida
 
 # ── DESMOTIVACIÓN ─────────────────────────────────────────────────────────────
 

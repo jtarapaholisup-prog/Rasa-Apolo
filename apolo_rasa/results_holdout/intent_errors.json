@@ -1,0 +1,146 @@
+[
+  {
+    "text": "estoy muy bien gracias",
+    "intent": "expresar_bienestar",
+    "intent_prediction": {
+      "name": "pedir_apoyo_emocional",
+      "confidence": 0.33082449436187744
+    }
+  },
+  {
+    "text": "dónde queda bienestar estudiantil",
+    "intent": "consultar_horario",
+    "intent_prediction": {
+      "name": "pedir_apoyo_emocional",
+      "confidence": 0.7387484312057495
+    }
+  },
+  {
+    "text": "nel",
+    "intent": "negar",
+    "intent_prediction": {
+      "name": "afirmar",
+      "confidence": 0.7819334864616394
+    }
+  },
+  {
+    "text": "no quiero hablar de eso",
+    "intent": "negar",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.5030080080032349
+    }
+  },
+  {
+    "text": "está bien",
+    "intent": "afirmar",
+    "intent_prediction": {
+      "name": "expresar_bienestar",
+      "confidence": 0.5464789867401123
+    }
+  },
+  {
+    "text": "entendido",
+    "intent": "afirmar",
+    "intent_prediction": {
+      "name": "saludar",
+      "confidence": 0.7078025937080383
+    }
+  },
+  {
+    "text": "la soledad me está afectando mucho",
+    "intent": "expresar_soledad",
+    "intent_prediction": {
+      "name": "pedir_apoyo_emocional",
+      "confidence": 0.5613619685173035
+    }
+  },
+  {
+    "text": "quién escribió Cien años de soledad",
+    "intent": "out_of_scope",
+    "intent_prediction": {
+      "name": "expresar_soledad",
+      "confidence": 0.7298400402069092
+    }
+  },
+  {
+    "text": "me da miedo perder la beca",
+    "intent": "expresar_miedo_academico",
+    "intent_prediction": {
+      "name": "consultar_becas",
+      "confidence": 0.8146664500236511
+    }
+  },
+  {
+    "text": "me da igual todo",
+    "intent": "expresar_desmotivacion",
+    "intent_prediction": {
+      "name": "negar",
+      "confidence": 0.5482155084609985
+    }
+  },
+  {
+    "text": "no me preocupa reprobar, me preocupa no llegar a hacer todo a tiempo",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "expresar_miedo_academico",
+      "confidence": 0.9994408488273621
+    }
+  },
+  {
+    "text": "no llego a estudiar todo",
+    "intent": "expresar_estres_academico",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.7014305591583252
+    }
+  },
+  {
+    "text": "no es que tenga sueño ni esté cansada, es algo que siento por dentro",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.9387549161911011
+    }
+  },
+  {
+    "text": "estoy muy deprimido y no sé cómo salir",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "pedir_apoyo_emocional",
+      "confidence": 0.9837785363197327
+    }
+  },
+  {
+    "text": "siento que todo está oscuro a mi alrededor",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.4620213806629181
+    }
+  },
+  {
+    "text": "es algo emocional, no físico, simplemente estoy mal",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_agotamiento",
+      "confidence": 0.9558541774749756
+    }
+  },
+  {
+    "text": "no es que no quiera estudiar, simplemente me siento mal sin razón clara",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_desmotivacion",
+      "confidence": 0.9981746673583984
+    }
+  },
+  {
+    "text": "no tiene que ver con los exámenes, es algo que siento igual sin ellos",
+    "intent": "expresar_tristeza",
+    "intent_prediction": {
+      "name": "expresar_miedo_academico",
+      "confidence": 0.9122722744941711
+    }
+  }
+]

@@ -26,3 +26,118 @@ rules:
   steps:
   - intent: pedir_apoyo_emocional
   - action: utter_apoyo_profesional
+
+# Las 6 respuestas emocionales core de Apolo — antes solo se aprendían de forma
+# implícita vía data/stories.yml (dejadas a discreción de TEDPolicy). Con un
+# dataset de diálogo chico, TED puede fallar en contextos poco vistos en
+# entrenamiento (ej. justo después de completar el flujo de horario) y
+# devolver silencio (action_listen sin ninguna respuesta). Como regla fija,
+# estas SIEMPRE disparan sin importar el historial de la conversación —
+# correcto porque una expresión emocional amerita respuesta pase lo que pase.
+- rule: responder estres academico siempre
+  steps:
+  - intent: expresar_estres_academico
+  - action: action_respuesta_estres
+
+- rule: responder tristeza siempre
+  steps:
+  - intent: expresar_tristeza
+  - action: action_respuesta_tristeza
+
+- rule: responder miedo academico siempre
+  steps:
+  - intent: expresar_miedo_academico
+  - action: action_respuesta_miedo
+
+- rule: responder desmotivacion siempre
+  steps:
+  - intent: expresar_desmotivacion
+  - action: action_respuesta_desmotivacion
+
+- rule: responder agotamiento siempre
+  steps:
+  - intent: expresar_agotamiento
+  - action: action_respuesta_agotamiento
+
+- rule: responder soledad siempre
+  steps:
+  - intent: expresar_soledad
+  - action: action_respuesta_soledad
+
+- rule: fuera de dominio
+  steps:
+  - intent: out_of_scope
+  - action: utter_fuera_de_dominio
+
+- rule: fallback de baja confianza
+  steps:
+  - intent: nlu_fallback
+  - action: action_default_fallback
+
+# ── Horario de estudio por chat ────────────────────────────────────────────────
+
+- rule: pedir horario de estudio directo
+  steps:
+  - intent: pedir_horario_estudio
+  - action: action_proponer_horario_estudio
+
+- rule: aceptar oferta de horario de estudio
+  condition:
+  - active_loop: ofrecer_horario_form
+  steps:
+  - action: ofrecer_horario_form
+  - active_loop: null
+  - slot_was_set:
+    - acepta_oferta: true
+  - action: action_proponer_horario_estudio
+
+- rule: rechazar oferta de horario de estudio
+  condition:
+  - active_loop: ofrecer_horario_form
+  steps:
+  - action: ofrecer_horario_form
+  - active_loop: null
+  - slot_was_set:
+    - acepta_oferta: false
+  - action: action_cerrar_oferta_horario
+
+- rule: confirmar propuesta de horario
+  condition:
+  - active_loop: confirmar_horario_form
+  steps:
+  - action: confirmar_horario_form
+  - active_loop: null
+  - slot_was_set:
+    - confirmado: true
+  - action: action_submit_confirmar_horario
+
+- rule: rechazar propuesta de horario
+  condition:
+  - active_loop: confirmar_horario_form
+  steps:
+  - action: confirmar_horario_form
+  - active_loop: null
+  - slot_was_set:
+    - confirmado: false
+  - action: action_cerrar_horario_rechazado
+
+# Reglas simples (sin condition) para las acciones terminales de este flujo.
+# Son necesarias porque, una vez que el active_loop ya pasó a null DENTRO de
+# las reglas de arriba, esa condition deja de cumplirse — así que cualquier
+# paso que se intente agregar a continuación de esas reglas nunca se aplica.
+# Estas reglas, al no depender de active_loop, sí son válidas sin importar
+# el camino por el que se llegó (oferta aceptada o pedido directo).
+- rule: escuchar tras confirmar horario de estudio
+  steps:
+  - action: action_submit_confirmar_horario
+  - action: action_listen
+
+- rule: escuchar tras rechazar propuesta de horario
+  steps:
+  - action: action_cerrar_horario_rechazado
+  - action: action_listen
+
+- rule: escuchar tras rechazar oferta de horario
+  steps:
+  - action: action_cerrar_oferta_horario
+  - action: action_listen

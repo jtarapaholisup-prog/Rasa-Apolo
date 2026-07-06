@@ -1,0 +1,10 @@
+version: "3.1"
+stories:
+- story: test soledad (C:\Users\Holi TI\Documents\Tesis\Motores\apolo_rasa\tests\test_stories.yml)
+  steps:
+  - intent: expresar_soledad
+  - action: action_respuesta_soledad  # predicted: action_unlikely_intent
+- story: test bienestar (C:\Users\Holi TI\Documents\Tesis\Motores\apolo_rasa\tests\test_stories.yml)
+  steps:
+  - intent: expresar_bienestar
+  - action: utter_bienestar  # predicted: action_unlikely_intent
